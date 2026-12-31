@@ -2,7 +2,7 @@
 
 **UniversalNAM** packs **3,258 unique guitar amplifiers** into a single real-time causal WaveNet conditioned on a continuous 192-dimensional amp embedding, paired with a zero-allocation C++20 DSP engine, 33 modular FX engines, and an 800x480 touchscreen / web interface targeting desktop Linux and Raspberry Pi 4.
 
-Read the writeup and try the interactive 3,258-amp UMAP explorer on [leonardopepino.latentsound.com](https://leonardopepino.latentsound.com/blog/2026/universal-nam/).
+Read the writeup and try the interactive 3,258-amp UMAP explorer on [leonardopepino.latentsound.com](https://leonardopepino.latentsound.com/blog/2026/universal-nam/), and download the pretrained v6 weights (`model_v6.nam3` + PyTorch checkpoint) from [Hugging Face (`lpepino/universal-nam`)](https://huggingface.co/lpepino/universal-nam).
 
 ![UniversalNAM Touchscreen Console UI](docs/ui_preview.png)
 
@@ -63,12 +63,13 @@ make fetch-livewdf
 make -j$(nproc)
 ```
 
-Run the interactive desktop simulator (with a `.nam3` model file in `data_local/model.nam3`):
+Download `model_v6.nam3` from [lpepino/universal-nam](https://huggingface.co/lpepino/universal-nam) and run the interactive desktop simulator:
 
 ```bash
-./build/nam3_sim ../data_local/model.nam3
+huggingface-cli download lpepino/universal-nam model_v6.nam3 --local-dir ../data_local
+./build/nam3_sim ../data_local/model_v6.nam3
 # Or start the phone/browser remote interface on http://localhost:8090:
-./build/nam3_web ../data_local/model.nam3
+./build/nam3_web ../data_local/model_v6.nam3
 ```
 
 ## Acknowledgments & Resources
