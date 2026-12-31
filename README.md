@@ -48,7 +48,7 @@ pytest
 
 Main workflow scripts:
 - **Pack `.nam` captures into an fp16 teacher bank:** `python scripts/pack_a2_teachers.py`
-- **Train Stage 1 Universal Auto-Decoder (`CondConv-64`):** `python scripts/train_all_amps_autodecoder_v6_colab.py`
+- **Train Stage 1 Universal Decoder-Only Model (`CondConv-64`):** `python scripts/train_all_amps_autodecoder_v6_colab.py`
 - **Train Stage 2 Unified Embedding Encoder:** `python scripts/train_v6_encoder_embed_colab.py`
 - **Export `.nam3` binary + UMAP coordinates:** `python scripts/export_v6_colab.py`
 - **Clone an amp or song tone into `user_clones.bin`:** `python scripts/clone_amp.py --help`
