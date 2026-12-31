@@ -71,6 +71,17 @@ Run the interactive desktop simulator (with a `.nam3` model file in `data_local/
 ./build/nam3_web ../data_local/model.nam3
 ```
 
+## Acknowledgments & Resources
+
+UniversalNAM builds directly on several open-source projects, datasets, and research ideas:
+
+- **[Neural Amp Modeler (NAM)](https://github.com/sdatkinson/neural-amp-modeler):** The WaveNet amp-modeling architecture, calibration probe, and open `.nam` model ecosystem by Steven Atkinson.
+- **[TONE3000](https://www.tone3000.com/):** The community repository of `.nam` amplifier captures and speaker cabinet / reverb impulse responses used to distill and calibrate the 3,258-amp embedding space.
+- **[LiveWDF](https://github.com/Yahiake/LiveWDF):** Real-time Wave Digital Filter circuit simulation and editable analog pedal schematics.
+- **[OpenAIR (University of York)](https://www.openair.hosted.york.ac.uk/):** Open acoustic impulse response library used for realistic room and hall convolution reverbs.
+- **[UMAP](https://github.com/lmcinnes/umap):** 2D manifold projection for navigating the learned 192D amp embedding space.
+- **Conditioning foundations:** FiLM ([Perez et al., 2018](https://arxiv.org/abs/1709.07871)) and CondConv ([Yang et al., 2019](https://arxiv.org/abs/1904.04971)).
+
 ## Citation
 
 If you build on UniversalNAM or find this useful in your work, please cite:
