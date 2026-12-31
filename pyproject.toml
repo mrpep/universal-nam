@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nam3"
+version = "0.1.0"
+description = "Universal conditioned Neural Amp Modeler (FiLM-NAM) with amortized amp embeddings"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "tqdm>=4.66.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+audio = [
+    "scipy>=1.11.0",
+    "soundfile>=0.12.1",
+]
+ml = [
+    "torch>=2.2.0",
+    "datasets>=2.18.0",
+    "huggingface-hub>=0.23.0",
+    "safetensors>=0.4.3",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+nam3-download = "nam3.data.tone3000:main"
+nam3-inspect = "nam3.data.inspect_nam:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nam3*"]
