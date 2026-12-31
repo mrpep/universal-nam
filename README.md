@@ -17,12 +17,10 @@ Read the writeup and try the interactive 3,258-amp UMAP explorer on [leonardopep
 - **Stage 2 Zero-Shot & Unaligned Tone Encoder (`nam3/models/amp_encoder_v2.py`):**
   - Unified `(X_IN, X_OUT)` transfer encoder with automatic coherence gating for both aligned amp captures and unaligned different-riff tone matching (`scripts/clone_amp.py`).
 - **Real-Time C++20 DSP Engine & 33-Engine Pedalboard (`firmware/`):**
-  - Lock-free double-buffered amp morphing, real UMAP 2D amp galaxy + 4-corner Kaoss XY morph pad, and level-matched `UNIVERSAL NAM` vs. `ORIG A2 NAM` A/B switching.
-  - Native 4x-oversampled SPICE-WDF overdrive/fuzz pedals (TS-9, Klon, RAT, Op-Amp Big Muff, Ram's Head) plus editable live schematics via [LiveWDF](https://github.com/Yahiake/LiveWDF).
-  - 512-tap cabinet IR loader (32 cabs), 23 convolution reverb IRs, chromatic YIN tuner, tap tempo, MIDI control, and creative/physics DSP modules (N-body orbital gravity delay, 12-boid flocking chorus, chaotic ODE attractors, modal resonator, 10-band drawable RTA graphic EQ, Buchla-style wavefolder, acoustic body resonator).
+  - Lock-free double-buffered amp morphing, real UMAP 2D amp galaxy + 4-corner XY morph pad, and level-matched `UNIVERSAL NAM` vs. `ORIG A2 NAM` A/B switching.
+  - Native 4x-oversampled SPICE-WDF overdrive, distortion, and fuzz pedals plus editable live schematics via [LiveWDF](https://github.com/Yahiake/LiveWDF).
+  - 512-tap cabinet IR loader (32 cabs), 23 convolution reverb IRs, chromatic YIN tuner, tap tempo, MIDI control, and creative/physics DSP modules (N-body orbital gravity delay, 12-boid flocking chorus, chaotic ODE attractors, modal resonator, 10-band drawable RTA graphic EQ, West-Coast wavefolder, acoustic body resonator).
   - Desktop X11/PulseAudio simulator (`nam3_sim`), zero-dependency browser/phone remote UI (`nam3_web`), and parity benchmark (`nam3_parity_bench`).
-- **Hardware Enclosure & BOM (`hardware/enclosure/`, `docs/hardware_bom_and_schematic.md`):**
-  - Parametric OpenSCAD and STL files for a 3D-printable 7" touchscreen Raspberry Pi 4 console.
 
 ## Repository Layout
 
@@ -31,10 +29,9 @@ nam3/                  Python package (models, losses, on-the-fly fp16 teacher, 
 scripts/               Stage 1 & Stage 2 training, .nam3 binary export, cloning CLI, UMAP blog builder
 firmware/
   dsp/                 Header-only C++20 real-time DSP (WaveNet, CondConv projector, WDF, 33 FX)
-  ui/                  800x480 software framebuffer UI (UMAP galaxy, Kaoss pad, rig editor, schematic view)
+  ui/                  800x480 software framebuffer UI (UMAP galaxy, XY morph pad, rig editor, schematic view)
   desktop/             X11 simulator (nam3_sim), HTTP/WebSocket remote (nam3_web), parity benchmark
-hardware/enclosure/    Parametric OpenSCAD + STL enclosure files
-docs/                  UI previews and Raspberry Pi 4 hardware BOM / schematic
+docs/                  UI previews
 tests/                 Pytest unit tests
 ```
 
