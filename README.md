@@ -96,6 +96,10 @@ If you build on UniversalNAM or find this useful in your work, please cite:
 }
 ```
 
+## Disclaimer
+
+All amplifier, speaker cabinet, pedal, and manufacturer names referenced in preset labels, screenshots, or metadata are trademarks of their respective owners. Preset names are inherited from community-submitted capture metadata on TONE3000 and are used strictly for descriptive, educational, and research identification. UniversalNAM is not affiliated with, endorsed by, or sponsored by any amplifier, pedal, or audio equipment manufacturer, and no original third-party `.nam` files or impulse responses are redistributed in this repository. This is an independent personal project and does not represent the views or work of Google Deepmind.
+
 ## License
 
 Code in this repository is released under the [MIT License](LICENSE). Third-party dependency [LiveWDF](https://github.com/Yahiake/LiveWDF) is fetched separately under its own license.
